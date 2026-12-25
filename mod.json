@@ -1,7 +1,7 @@
 {
 	"id": "editor_colors",
 	"name": "Editor Colors",
-	"version": "1.0.1",
+	"version": "1.0.2",
 	"author": "Pentatrate",
 	"description": "Customize background and player colors for the editor.",
 	"config": {},
